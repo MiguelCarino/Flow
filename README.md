@@ -79,6 +79,29 @@ here. See [docs/SCOPE.md](docs/SCOPE.md) for what comes next.
 - Not real-time collaboration on the website. The self-hosted server in
   `server/` adds it: see [docs/SERVER.md](docs/SERVER.md).
 
+## Dependencies per platform
+
+| | Use | Develop and test | The server (`server/`) |
+|---|---|---|---|
+| **Linux** | any current browser, nothing to install | Python 3 (the local server); Chromium for `tests/run.sh` | Go 1.26+, standard library only |
+| **macOS** | any current browser | Python 3; Chromium in `/Applications`, where `tests/run.sh` finds it | Go 1.26+ |
+| **Windows** | any current browser | Python 3; `tests/run.sh` is bash, so the suites run on Linux or macOS | Go 1.26+ |
+
+Hosting the server: the Go binary behind a reverse proxy that speaks HTTPS ([docs/SERVER.md](docs/SERVER.md)).
+
+```
+# Fedora (on an Atomic desktop, inside a toolbox)
+sudo dnf install python3 chromium golang
+# Debian/Ubuntu (Debian 13's Go is 1.24: take Go 1.26+ from go.dev)
+sudo apt install python3 chromium
+# macOS, Homebrew
+brew install python go
+brew install --cask ungoogled-chromium
+# Windows
+winget install --id Python.Python.3.13
+winget install --id GoLang.Go
+```
+
 ## Development
 
 Static files. No build step, no framework, nothing loaded from another host.
