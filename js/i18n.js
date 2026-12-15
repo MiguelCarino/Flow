@@ -159,7 +159,8 @@ const WORDS = {
     'Decisions': ['Decisiones', 'Decisões', '判断', 'Решения'],
     'Links': ['Enlaces', 'Links', 'リンク', 'Связи'],
     'Sources': ['Fuentes', 'Fontes', 'ソース', 'Источники'],
-    'Languages': ['Idiomas', 'Idiomas', '言語', 'Языки']
+    'Languages': ['Idiomas', 'Idiomas', '言語', 'Языки'],
+    'JavaScript licence information': ['Información de licencias de JavaScript', 'Informações de licença do JavaScript', 'JavaScriptのライセンス情報', 'Сведения о лицензиях JavaScript']
 };
 // What the Simple view and Play say: every language must have every one.
 const CLIENT_KEYS = Object.keys(WORDS).slice(0, Object.keys(WORDS).indexOf('↶ Undo'));
