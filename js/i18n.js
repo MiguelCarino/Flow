@@ -159,7 +159,8 @@ const WORDS = {
     'Decisions': ['Decisiones', 'Decisões', '判断', 'Решения'],
     'Links': ['Enlaces', 'Links', 'リンク', 'Связи'],
     'Sources': ['Fuentes', 'Fontes', 'ソース', 'Источники'],
-    'Languages': ['Idiomas', 'Idiomas', '言語', 'Языки']
+    'Languages': ['Idiomas', 'Idiomas', '言語', 'Языки'],
+    'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': ['JavaScript: cada script que ejecuta esta página es software libre, listado con su licencia y su código fuente para GNU LibreJS.', 'JavaScript: cada script que esta página executa é software livre, listado com sua licença e seu código-fonte para o GNU LibreJS.', 'JavaScript：このページが実行するスクリプトはすべて自由ソフトウェアです。GNU LibreJS 向けに、それぞれのライセンスとソースを掲載しています。', 'JavaScript: все скрипты этой страницы — свободные программы; их лицензии и исходный код перечислены для GNU LibreJS.']
 };
 // What the Simple view and Play say: every language must have every one.
 const CLIENT_KEYS = Object.keys(WORDS).slice(0, Object.keys(WORDS).indexOf('↶ Undo'));
